@@ -52,7 +52,7 @@
     "yargs": "^18.2.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@jest/globals": "^30.5.2",
     "@tsconfig/node20": "^20.1.11",
