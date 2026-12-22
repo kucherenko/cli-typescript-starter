@@ -68,7 +68,7 @@
     "jscpd": "^5.4.3",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.97.0",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "semantic-release": "^26.0.3",
     "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
